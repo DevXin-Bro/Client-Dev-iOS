@@ -2517,6 +2517,10 @@ struct TpyePickItem_t753DA9C0FBBDE5421D45FDD99BBCC5FFF469DD40
 {
 	int32_t ___value__;
 };
+struct Status_t3F8904FBDC6FAD87099A6DF12FBE1510671D995E 
+{
+	int32_t ___value__;
+};
 struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
 {
 };
@@ -4991,8 +4995,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void mGraphics_fillRect_mC051D8A86080497C1437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCanvas_resetTrans_m5A45DF652C73BB99B0669BB4B2FF93A9425F1DDA (mGraphics_tFFF36620C2F1ECA6BBC6AC4BCF15E153A4EB5B21* ___0_g, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void mGraphics_drawImage_m26D5D7CA7BDF238D6367501561A8FF14BA272F7F (mGraphics_tFFF36620C2F1ECA6BBC6AC4BCF15E153A4EB5B21* __this, Image_t6BFD91A4F16B701FE21D599D02B7D3D6340FDA08* ___0_image, int32_t ___1_x, int32_t ___2_y, int32_t ___3_anchor, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* TouchScreenKeyboard_get_text_m74593E81B017446204A9DB1F7359922A2C005B1E (TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TField_setText_m356FA3D9101679B6EFCFF58AE1CEA7D86F02A2FC (TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207* __this, String_t* ___0_text, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TouchScreenKeyboard_get_done_mA22B6A047F91D949AA8ABC97ACE6CD8D15320004 (TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TouchScreenKeyboard_get_status_mCC466FDEC7E1913D8585ABA7F048FC198CB19504 (TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Command_performAction_m7B34B07D6974113932D74430135A744B7986B717 (Command_t7D0354D59D0EE27827DFD6E452FE304FC99C577E* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TField_setTextBox_mA5CA8C6829049345D6B790823C0DFEC7A22E7C81 (TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameCanvas_isPointerHoldIn_m26E14A9B6E34F657BBC7089951387A3F4C97CCC6 (int32_t ___0_x, int32_t ___1_y, int32_t ___2_w, int32_t ___3_h, const RuntimeMethod* method) ;
@@ -5005,6 +5010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Thread_get_Name_mCC8A62E6DC4783F8B8
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* TouchScreenKeyboard_Open_mA2E0457FBFAE507CAFA0348F08660DB6C205A84C (String_t* ___0_text, int32_t ___1_t, bool ___2_autoCorrection, bool ___3_multiline, bool ___4_secure, bool ___5_alert, String_t* ___6_caption, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Cout_LogWarning_m7331A841FC2183A84EB3355383E543C178257B31 (String_t* ___0_str, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TouchScreenKeyboard_set_active_m4382D57F87E4C86B59864E86BE93A8A2A474B7C2 (TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* __this, bool ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_CreateString_mB7B3AC2AF28010538650051A9000369B1CD6BAB6 (String_t* __this, CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___0_val, int32_t ___1_startIndex, int32_t ___2_length, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
@@ -5343,7 +5349,6 @@ inline bool Enumerator_MoveNext_m73E4142822CDF796E8D9E3AFE11ED21C841A06D5 (Enume
 	return ((  bool (*) (Enumerator_t0BC48837A338C224F5FB684017243B8F900B5A20*, const RuntimeMethod*))Enumerator_MoveNext_m73E4142822CDF796E8D9E3AFE11ED21C841A06D5_gshared)(__this, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Menu_startAt_m42347131F37EA8BC5887A8D149101F99CE283328 (Menu_t483F30D22720B71F96E3B283DE07C003FEAC393C* __this, MyVector_t092E04D736B5AF2AA5B4E0EC5834FD73355C80B6* ___0_menuItems, int32_t ___1_pos, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* XmapController_GetMapName_m0058520C2B79C4643E6DEAB9BF25BC6BC92CE410 (int32_t ___0_id, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Panel_hide_m0D818CDD828FEB363F983E9711B68A56C862B188 (Panel_t62BBB4B9A780F0379E72D5168958F1977216F3FA* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void XmapController_NextMap_m15F9E2117D19417611C099235C561985C82CB118 (MapNext_t8F01D921D8637DF25E405084F1D93AB4998F3EC7 ___0_mapNext, const RuntimeMethod* method) ;
@@ -8259,6 +8264,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TField_update_m8E9CD645AA8B62A31A651A113
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
+	bool V_0 = false;
+	String_t* V_1 = NULL;
+	String_t* G_B12_0 = NULL;
+	int32_t G_B18_0 = 0;
 	{
 		__this->___isPaintCarret = (bool)1;
 		il2cpp_codegen_runtime_class_init_inline(Main_tCF03148AB45B179CD6322FEAA48B616AC04B45B2_il2cpp_TypeInfo_var);
@@ -8298,7 +8307,7 @@ IL_0035:
 		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_4 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
 		if (!L_4)
 		{
-			goto IL_0092;
+			goto IL_00f9;
 		}
 	}
 	{
@@ -8306,7 +8315,7 @@ IL_0035:
 		TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207* L_5 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___currentTField;
 		if ((!(((RuntimeObject*)(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207*)L_5) == ((RuntimeObject*)(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207*)__this))))
 		{
-			goto IL_0092;
+			goto IL_00f9;
 		}
 	}
 	{
@@ -8315,98 +8324,186 @@ IL_0035:
 		NullCheck(L_6);
 		String_t* L_7;
 		L_7 = TouchScreenKeyboard_get_text_m74593E81B017446204A9DB1F7359922A2C005B1E(L_6, NULL);
-		NullCheck(L_7);
-		int32_t L_8;
-		L_8 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_7, NULL);
-		int32_t L_9 = __this->___maxTextLenght;
-		if ((((int32_t)L_8) > ((int32_t)L_9)))
+		if (!L_7)
 		{
-			goto IL_0073;
+			goto IL_00ad;
 		}
 	}
 	{
-		bool L_10 = __this->___isFocus;
-		if (!L_10)
+		bool L_8 = __this->___isFocus;
+		if (!L_8)
 		{
-			goto IL_0073;
+			goto IL_00ad;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
-		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_11 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
-		NullCheck(L_11);
-		String_t* L_12;
-		L_12 = TouchScreenKeyboard_get_text_m74593E81B017446204A9DB1F7359922A2C005B1E(L_11, NULL);
-		TField_setText_m356FA3D9101679B6EFCFF58AE1CEA7D86F02A2FC(__this, L_12, NULL);
+		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_9 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
+		NullCheck(L_9);
+		String_t* L_10;
+		L_10 = TouchScreenKeyboard_get_text_m74593E81B017446204A9DB1F7359922A2C005B1E(L_9, NULL);
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_10, NULL);
+		int32_t L_12 = __this->___maxTextLenght;
+		if ((((int32_t)L_11) > ((int32_t)L_12)))
+		{
+			goto IL_0081;
+		}
 	}
-
-IL_0073:
 	{
 		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
 		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_13 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
 		NullCheck(L_13);
-		bool L_14;
-		L_14 = TouchScreenKeyboard_get_done_mA22B6A047F91D949AA8ABC97ACE6CD8D15320004(L_13, NULL);
-		if (!L_14)
-		{
-			goto IL_0092;
-		}
-	}
-	{
-		Command_t7D0354D59D0EE27827DFD6E452FE304FC99C577E* L_15 = __this->___cmdDoneAction;
-		if (!L_15)
-		{
-			goto IL_0092;
-		}
-	}
-	{
-		Command_t7D0354D59D0EE27827DFD6E452FE304FC99C577E* L_16 = __this->___cmdDoneAction;
-		NullCheck(L_16);
-		Command_performAction_m7B34B07D6974113932D74430135A744B7986B717(L_16, NULL);
+		String_t* L_14;
+		L_14 = TouchScreenKeyboard_get_text_m74593E81B017446204A9DB1F7359922A2C005B1E(L_13, NULL);
+		G_B12_0 = L_14;
+		goto IL_0097;
 	}
 
-IL_0092:
+IL_0081:
 	{
-		int32_t L_17 = __this->___counter;
-		__this->___counter = ((int32_t)il2cpp_codegen_add(L_17, 1));
-		int32_t L_18 = __this->___keyInActiveState;
-		if ((((int32_t)L_18) <= ((int32_t)0)))
+		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
+		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_15 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
+		NullCheck(L_15);
+		String_t* L_16;
+		L_16 = TouchScreenKeyboard_get_text_m74593E81B017446204A9DB1F7359922A2C005B1E(L_15, NULL);
+		int32_t L_17 = __this->___maxTextLenght;
+		NullCheck(L_16);
+		String_t* L_18;
+		L_18 = String_Substring_mB1D94F47935D22E130FF2C01DBB6A4135FBB76CE(L_16, 0, L_17, NULL);
+		G_B12_0 = L_18;
+	}
+
+IL_0097:
+	{
+		V_1 = G_B12_0;
+		String_t* L_19 = V_1;
+		String_t* L_20 = __this->___text;
+		bool L_21;
+		L_21 = String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6(L_19, L_20, NULL);
+		if (!L_21)
 		{
-			goto IL_00f8;
+			goto IL_00ad;
 		}
 	}
 	{
-		int32_t L_19 = __this->___keyInActiveState;
-		__this->___keyInActiveState = ((int32_t)il2cpp_codegen_subtract(L_19, 1));
-		int32_t L_20 = __this->___keyInActiveState;
-		if (L_20)
+		String_t* L_22 = V_1;
+		TField_setText_m356FA3D9101679B6EFCFF58AE1CEA7D86F02A2FC(__this, L_22, NULL);
+	}
+
+IL_00ad:
+	{
+		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
+		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_23 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
+		NullCheck(L_23);
+		int32_t L_24;
+		L_24 = TouchScreenKeyboard_get_status_mCC466FDEC7E1913D8585ABA7F048FC198CB19504(L_23, NULL);
+		V_0 = (bool)((((int32_t)L_24) == ((int32_t)1))? 1 : 0);
+		bool L_25 = V_0;
+		if (L_25)
 		{
-			goto IL_00f8;
+			goto IL_00da;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
+		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_26 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
+		NullCheck(L_26);
+		int32_t L_27;
+		L_27 = TouchScreenKeyboard_get_status_mCC466FDEC7E1913D8585ABA7F048FC198CB19504(L_26, NULL);
+		if ((((int32_t)L_27) == ((int32_t)2)))
+		{
+			goto IL_00da;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
+		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_28 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
+		NullCheck(L_28);
+		int32_t L_29;
+		L_29 = TouchScreenKeyboard_get_status_mCC466FDEC7E1913D8585ABA7F048FC198CB19504(L_28, NULL);
+		G_B18_0 = ((((int32_t)L_29) == ((int32_t)3))? 1 : 0);
+		goto IL_00db;
+	}
+
+IL_00da:
+	{
+		G_B18_0 = 1;
+	}
+
+IL_00db:
+	{
+		if (!G_B18_0)
+		{
+			goto IL_00f9;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
+		((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb = (TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb), (void*)(TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A*)NULL);
+		bool L_30 = V_0;
+		if (!L_30)
+		{
+			goto IL_00f9;
+		}
+	}
+	{
+		Command_t7D0354D59D0EE27827DFD6E452FE304FC99C577E* L_31 = __this->___cmdDoneAction;
+		if (!L_31)
+		{
+			goto IL_00f9;
+		}
+	}
+	{
+		Command_t7D0354D59D0EE27827DFD6E452FE304FC99C577E* L_32 = __this->___cmdDoneAction;
+		NullCheck(L_32);
+		Command_performAction_m7B34B07D6974113932D74430135A744B7986B717(L_32, NULL);
+	}
+
+IL_00f9:
+	{
+		int32_t L_33 = __this->___counter;
+		__this->___counter = ((int32_t)il2cpp_codegen_add(L_33, 1));
+		int32_t L_34 = __this->___keyInActiveState;
+		if ((((int32_t)L_34) <= ((int32_t)0)))
+		{
+			goto IL_015f;
+		}
+	}
+	{
+		int32_t L_35 = __this->___keyInActiveState;
+		__this->___keyInActiveState = ((int32_t)il2cpp_codegen_subtract(L_35, 1));
+		int32_t L_36 = __this->___keyInActiveState;
+		if (L_36)
+		{
+			goto IL_015f;
 		}
 	}
 	{
 		__this->___indexOfActiveChar = 0;
 		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
-		int32_t L_21 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___mode;
-		if ((!(((uint32_t)L_21) == ((uint32_t)1))))
+		int32_t L_37 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___mode;
+		if ((!(((uint32_t)L_37) == ((uint32_t)1))))
 		{
-			goto IL_00e8;
+			goto IL_014f;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
-		int32_t L_22 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___lastKey;
-		int32_t L_23 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___changeModeKey;
-		if ((((int32_t)L_22) == ((int32_t)L_23)))
+		int32_t L_38 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___lastKey;
+		int32_t L_39 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___changeModeKey;
+		if ((((int32_t)L_38) == ((int32_t)L_39)))
 		{
-			goto IL_00e8;
+			goto IL_014f;
 		}
 	}
 	{
-		bool L_24 = __this->___isFocus;
-		if (!L_24)
+		bool L_40 = __this->___isFocus;
+		if (!L_40)
 		{
-			goto IL_00e8;
+			goto IL_014f;
 		}
 	}
 	{
@@ -8414,61 +8511,61 @@ IL_0092:
 		((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___mode = 0;
 	}
 
-IL_00e8:
+IL_014f:
 	{
 		il2cpp_codegen_runtime_class_init_inline(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var);
 		((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___lastKey = ((int32_t)-1984);
 		TField_setPasswordTest_mCAD04D86F005FF02BE2C1B9DA15ABEA1E879C0E5(__this, NULL);
 	}
 
-IL_00f8:
+IL_015f:
 	{
-		int32_t L_25 = __this->___showCaretCounter;
-		if ((((int32_t)L_25) <= ((int32_t)0)))
+		int32_t L_41 = __this->___showCaretCounter;
+		if ((((int32_t)L_41) <= ((int32_t)0)))
 		{
-			goto IL_010f;
+			goto IL_0176;
 		}
 	}
 	{
-		int32_t L_26 = __this->___showCaretCounter;
-		__this->___showCaretCounter = ((int32_t)il2cpp_codegen_subtract(L_26, 1));
+		int32_t L_42 = __this->___showCaretCounter;
+		__this->___showCaretCounter = ((int32_t)il2cpp_codegen_subtract(L_42, 1));
 	}
 
-IL_010f:
+IL_0176:
 	{
 		il2cpp_codegen_runtime_class_init_inline(GameCanvas_t06E1C9509702A0E619096C516301D54C571414E6_il2cpp_TypeInfo_var);
-		bool L_27 = ((GameCanvas_t06E1C9509702A0E619096C516301D54C571414E6_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t06E1C9509702A0E619096C516301D54C571414E6_il2cpp_TypeInfo_var))->___isPointerJustRelease;
-		if (!L_27)
+		bool L_43 = ((GameCanvas_t06E1C9509702A0E619096C516301D54C571414E6_StaticFields*)il2cpp_codegen_static_fields_for(GameCanvas_t06E1C9509702A0E619096C516301D54C571414E6_il2cpp_TypeInfo_var))->___isPointerJustRelease;
+		if (!L_43)
 		{
-			goto IL_011c;
+			goto IL_0183;
 		}
 	}
 	{
 		TField_setTextBox_mA5CA8C6829049345D6B790823C0DFEC7A22E7C81(__this, NULL);
 	}
 
-IL_011c:
+IL_0183:
 	{
-		int32_t L_28 = __this->___indexDau;
-		if ((((int32_t)L_28) == ((int32_t)(-1))))
+		int32_t L_44 = __this->___indexDau;
+		if ((((int32_t)L_44) == ((int32_t)(-1))))
 		{
-			goto IL_0140;
+			goto IL_01a7;
 		}
 	}
 	{
-		int32_t L_29;
-		L_29 = Environment_get_TickCount_m183BFCF001E12849E3D898957F0B81FD88BA183C(NULL);
-		int64_t L_30 = __this->___timeDau;
-		if ((((int64_t)((int64_t)il2cpp_codegen_subtract(((int64_t)((int32_t)(L_29/((int32_t)100)))), L_30))) <= ((int64_t)((int64_t)5))))
+		int32_t L_45;
+		L_45 = Environment_get_TickCount_m183BFCF001E12849E3D898957F0B81FD88BA183C(NULL);
+		int64_t L_46 = __this->___timeDau;
+		if ((((int64_t)((int64_t)il2cpp_codegen_subtract(((int64_t)((int32_t)(L_45/((int32_t)100)))), L_46))) <= ((int64_t)((int64_t)5))))
 		{
-			goto IL_0140;
+			goto IL_01a7;
 		}
 	}
 	{
 		__this->___indexDau = (-1);
 	}
 
-IL_0140:
+IL_01a7:
 	{
 		return;
 	}
@@ -8800,7 +8897,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TField_clearKb_m61B581B7DD8F8802977E7111
 		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_0 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
 		if (!L_0)
 		{
-			goto IL_0016;
+			goto IL_0027;
 		}
 	}
 	{
@@ -8809,9 +8906,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TField_clearKb_m61B581B7DD8F8802977E7111
 		String_t* L_2 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		NullCheck(L_1);
 		TouchScreenKeyboard_set_text_m0A8AA05F4D9D27E8764955F0041452145B6C6FBB(L_1, L_2, NULL);
+		TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A* L_3 = ((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb;
+		NullCheck(L_3);
+		TouchScreenKeyboard_set_active_m4382D57F87E4C86B59864E86BE93A8A2A474B7C2(L_3, (bool)0, NULL);
+		((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb = (TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&((TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_StaticFields*)il2cpp_codegen_static_fields_for(TField_t2EFCFDB8E1A329B2AF26CFC0546E486F7C539207_il2cpp_TypeInfo_var))->___kb), (void*)(TouchScreenKeyboard_tE87B78A3DAED69816B44C99270A734682E093E7A*)NULL);
 	}
 
-IL_0016:
+IL_0027:
 	{
 		return;
 	}
