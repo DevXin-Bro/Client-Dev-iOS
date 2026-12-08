@@ -6,7 +6,7 @@ on:
       xcode_dir:
         description: "Thư mục chứa project Xcode (dùng '.' nếu để ngay thư mục gốc repo)"
         required: true
-        default: "iOSBuild"
+        default: "."
         type: string
       scheme:
         description: "Xcode Scheme (mặc định của Unity là Unity-iPhone)"
@@ -26,10 +26,20 @@ on:
         required: true
         default: "UnityApp-unsigned"
         type: string
+      runner:
+        description: "Máy Mac GitHub (đổi nếu gặp lỗi hết máy macOS arm64)"
+        required: true
+        default: "macos-15-intel"
+        type: choice
+        options:
+          - macos-15-intel
+          - macos-14
+          - macos-15
+          - macos-latest
 
 jobs:
   build-unsigned-ipa:
-    runs-on: macos-latest
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
 
     steps:
       - name: Checkout repository
