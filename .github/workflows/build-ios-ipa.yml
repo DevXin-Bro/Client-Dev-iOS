@@ -37,6 +37,9 @@ on:
           - macos-15
           - macos-latest
 
+permissions:
+  contents: write
+
 jobs:
   build-unsigned-ipa:
     runs-on: ${{ inputs.runner || 'macos-15-intel' }}
@@ -160,10 +163,41 @@ jobs:
 
           ls -lh "$OUT_DIR/${SAFE_IPA_NAME}.ipa"
 
+      - name: Upload unsigned IPA to GitHub Release
+        id: upload_release
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          IPAS=( "$RUNNER_TEMP"/ipa_out/*.ipa )
+          if [ ${#IPAS[@]} -eq 0 ]; then
+            echo "::error::Không tìm thấy file .ipa để upload"
+            exit 1
+          fi
+          TAG="ipa-build-${GITHUB_RUN_NUMBER}-${GITHUB_RUN_ATTEMPT}"
+          gh release create "$TAG" \
+            "${IPAS[@]}" \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "iOS IPA Build #${GITHUB_RUN_NUMBER}" \
+            --notes "Unsigned iOS IPA built by GitHub Actions (run #${GITHUB_RUN_NUMBER})." \
+            --prerelease
+          echo "Đã tải file .ipa lên GitHub Release: https://github.com/${GITHUB_REPOSITORY}/releases/tag/${TAG}"
+
       - name: Upload unsigned IPA artifact
+        id: upload_artifact
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.ipa_name }}
           path: ${{ runner.temp }}/ipa_out/*.ipa
           retention-days: 7
+          compression-level: 0
           if-no-files-found: error
+
+      - name: Verify IPA upload succeeded
+        if: steps.upload_release.outcome != 'success' && steps.upload_artifact.outcome != 'success'
+        run: |
+          echo "::error::Cả hai bước tải lên (GitHub Release và Artifact) đều thất bại."
+          exit 1
