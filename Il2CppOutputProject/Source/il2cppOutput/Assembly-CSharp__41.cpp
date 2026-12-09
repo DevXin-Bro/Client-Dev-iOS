@@ -5237,12 +5237,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LoginScr_doRegister_mDAD35F62E5BBA866652
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCanvas_startYesNoDlg_m6A4FB99EAFD7F15B69835C0A404FA200B9720F7F (String_t* ___0_info, Command_t7D0354D59D0EE27827DFD6E452FE304FC99C577E* ___1_cmdYes, Command_t7D0354D59D0EE27827DFD6E452FE304FC99C577E* ___2_cmdNo, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameCanvas_doResetToLoginScr_m7558D733B33D9589218D09FD2AF1822E40191798 (GameCanvas_t06E1C9509702A0E619096C516301D54C571414E6* __this, mScreen_tC2AA1674D96BCF07D312A61510A64759B39E4658* ___0_screen, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C void DEFAULT_CALL _SMSsend(char*, char*, int32_t);
-IL2CPP_EXTERN_C int32_t DEFAULT_CALL _unpause();
-IL2CPP_EXTERN_C int32_t DEFAULT_CALL _checkRotation();
-IL2CPP_EXTERN_C int32_t DEFAULT_CALL _back();
-IL2CPP_EXTERN_C int32_t DEFAULT_CALL _Send();
-IL2CPP_EXTERN_C void DEFAULT_CALL _purchaseItem(char*, char*, char*);
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
@@ -14988,79 +14982,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InputStream__ctor_m7AD59CE5C7C5D2DFC6320
 #endif
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSPlugins__SMSsend_m53898E86FCF36FF7039E09404F9C986C4EEEB572 (String_t* ___0_tophone, String_t* ___1_withtext, int32_t ___2_n, const RuntimeMethod* method) 
 {
-	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, char*, int32_t);
-
-	char* ____0_tophone_marshaled = NULL;
-	____0_tophone_marshaled = il2cpp_codegen_marshal_string(___0_tophone);
-
-	char* ____1_withtext_marshaled = NULL;
-	____1_withtext_marshaled = il2cpp_codegen_marshal_string(___1_withtext);
-
-	reinterpret_cast<PInvokeFunc>(_SMSsend)(____0_tophone_marshaled, ____1_withtext_marshaled, ___2_n);
-
-	il2cpp_codegen_marshal_free(____0_tophone_marshaled);
-	____0_tophone_marshaled = NULL;
-
-	il2cpp_codegen_marshal_free(____1_withtext_marshaled);
-	____1_withtext_marshaled = NULL;
-
+	{
+		return;
+	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t iOSPlugins__unpause_mDF2CC6A00DFBF2E6CBE60DB83198A53472EA7088 (const RuntimeMethod* method) 
 {
-	typedef int32_t (DEFAULT_CALL *PInvokeFunc) ();
-
-	int32_t returnValue = reinterpret_cast<PInvokeFunc>(_unpause)();
-
-	return returnValue;
+	{
+		return 0;
+	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t iOSPlugins__checkRotation_m7E61A908FDCFE9F3248434C09C4DFF8EB2B4BEA4 (const RuntimeMethod* method) 
 {
-	typedef int32_t (DEFAULT_CALL *PInvokeFunc) ();
-
-	int32_t returnValue = reinterpret_cast<PInvokeFunc>(_checkRotation)();
-
-	return returnValue;
+	{
+		return 0;
+	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t iOSPlugins__back_m9E83A81FC181C12012FC227332021174E47839D7 (const RuntimeMethod* method) 
 {
-	typedef int32_t (DEFAULT_CALL *PInvokeFunc) ();
-
-	int32_t returnValue = reinterpret_cast<PInvokeFunc>(_back)();
-
-	return returnValue;
+	{
+		return 0;
+	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t iOSPlugins__Send_m0267B9FAD222A888412743109323AD92B66E40C6 (const RuntimeMethod* method) 
 {
-	typedef int32_t (DEFAULT_CALL *PInvokeFunc) ();
-
-	int32_t returnValue = reinterpret_cast<PInvokeFunc>(_Send)();
-
-	return returnValue;
+	{
+		return 0;
+	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void iOSPlugins__purchaseItem_m7F6B35EF881130EE1D5E55333841E990F58113A5 (String_t* ___0_itemID, String_t* ___1_userName, String_t* ___2_gameID, const RuntimeMethod* method) 
 {
-	typedef void (DEFAULT_CALL *PInvokeFunc) (char*, char*, char*);
-
-	char* ____0_itemID_marshaled = NULL;
-	____0_itemID_marshaled = il2cpp_codegen_marshal_string(___0_itemID);
-
-	char* ____1_userName_marshaled = NULL;
-	____1_userName_marshaled = il2cpp_codegen_marshal_string(___1_userName);
-
-	char* ____2_gameID_marshaled = NULL;
-	____2_gameID_marshaled = il2cpp_codegen_marshal_string(___2_gameID);
-
-	reinterpret_cast<PInvokeFunc>(_purchaseItem)(____0_itemID_marshaled, ____1_userName_marshaled, ____2_gameID_marshaled);
-
-	il2cpp_codegen_marshal_free(____0_itemID_marshaled);
-	____0_itemID_marshaled = NULL;
-
-	il2cpp_codegen_marshal_free(____1_userName_marshaled);
-	____1_userName_marshaled = NULL;
-
-	il2cpp_codegen_marshal_free(____2_gameID_marshaled);
-	____2_gameID_marshaled = NULL;
-
+	{
+		return;
+	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t iOSPlugins_Check_mC6B7C3B9B74F504948B803835BED7A9F3E294B0E (const RuntimeMethod* method) 
 {
