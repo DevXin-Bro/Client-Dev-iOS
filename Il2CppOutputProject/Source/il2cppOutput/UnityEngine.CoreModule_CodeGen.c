@@ -4787,15 +4787,15 @@ static const Il2CppRGCTXDefinition s_rgctxValues[161] =
 };
 static TypeDefinitionIndex s_staticConstructorsToRunAtStartup[10] = 
 {
-	2977,
+	2974,
+	3130,
+	3131,
+	3132,
 	3133,
 	3134,
 	3135,
 	3136,
 	3137,
-	3138,
-	3139,
-	3140,
 	0,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_CoreModule_CodeGenModule;

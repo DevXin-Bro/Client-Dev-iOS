@@ -1757,7 +1757,6 @@ struct Panel_t60AA267039E46BF73171DC69216A4FF77F02D3C5  : public RuntimeObject
 	int32_t ___keyTouchLock;
 	int32_t ___keyToundGD;
 	int32_t ___keyTouchCombine;
-	int32_t ___keyTouchMapButton;
 	int32_t ___indexMouse;
 	bool ___justRelease;
 	int32_t ___keyTouchTab;
@@ -3770,6 +3769,8 @@ struct Panel_t60AA267039E46BF73171DC69216A4FF77F02D3C5_StaticFields
 	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgBantay;
 	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgX;
 	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgMap;
+	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgMapButton;
+	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgMapButtonFocus;
 	String_t* ___specialInfo;
 	int16_t ___spearcialImage;
 	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgStar;
@@ -4790,6 +4791,7 @@ struct GameScr_t2AE7C9A59850CDC5DBFAA080779E244B39EDC2BF_StaticFields
 	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgLbtnFocus2;
 	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgAnalog1;
 	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgAnalog2;
+	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* ___imgAnalog2Focus;
 	int8_t ___typeViewInfo;
 	int8_t ___typeActive;
 	InfoMe_tF89092F47E01750AF655BD06BA8486F3F17FF692* ___info1;
@@ -14180,6 +14182,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Command_paint_m451D0AC1B0EF6129C564FBB45
 	Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* G_B8_2 = NULL;
 	mGraphics_t2554EA76532EF98866A41EA8BC8B7842C9D33536* G_B8_3 = NULL;
 	int32_t G_B32_0 = 0;
+	mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49* G_B35_0 = NULL;
 	{
 		Image_tD8D8010ACDC2E4565551745140EEAAE637970ADF* L_0 = __this->___img;
 		if (!L_0)
@@ -14511,31 +14514,31 @@ IL_02bb:
 		bool L_100 = __this->___isFocus;
 		if (L_100)
 		{
-			goto IL_02e0;
+			goto IL_02cb;
 		}
 	}
 	{
 		il2cpp_codegen_runtime_class_init_inline(mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49_il2cpp_TypeInfo_var);
 		mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49* L_101 = ((mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49_StaticFields*)il2cpp_codegen_static_fields_for(mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49_il2cpp_TypeInfo_var))->___tahoma_7b_white;
-		mGraphics_t2554EA76532EF98866A41EA8BC8B7842C9D33536* L_102 = ___0_g;
-		String_t* L_103 = __this->___caption;
-		int32_t L_104 = V_0;
-		int32_t L_105 = __this->___y;
-		NullCheck(L_101);
-		mFont_drawString_mDE469A4CB16A3F3FD04A903AB97B4A92388530B2(L_101, L_102, L_103, L_104, ((int32_t)il2cpp_codegen_add(L_105, 7)), 2, NULL);
-		return;
+		G_B35_0 = L_101;
+		goto IL_02d0;
 	}
 
-IL_02e0:
+IL_02cb:
 	{
 		il2cpp_codegen_runtime_class_init_inline(mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49_il2cpp_TypeInfo_var);
-		mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49* L_106 = ((mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49_StaticFields*)il2cpp_codegen_static_fields_for(mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49_il2cpp_TypeInfo_var))->___tahoma_7b_white;
-		mGraphics_t2554EA76532EF98866A41EA8BC8B7842C9D33536* L_107 = ___0_g;
-		String_t* L_108 = __this->___caption;
-		int32_t L_109 = V_0;
-		int32_t L_110 = __this->___y;
-		NullCheck(L_106);
-		mFont_drawString_mDE469A4CB16A3F3FD04A903AB97B4A92388530B2(L_106, L_107, L_108, L_109, ((int32_t)il2cpp_codegen_add(L_110, 7)), 2, NULL);
+		mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49* L_102 = ((mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49_StaticFields*)il2cpp_codegen_static_fields_for(mFont_t4E2D1841F80BBC004E6063F5D4655BD434DA9E49_il2cpp_TypeInfo_var))->___tahoma_7b_green2;
+		G_B35_0 = L_102;
+	}
+
+IL_02d0:
+	{
+		mGraphics_t2554EA76532EF98866A41EA8BC8B7842C9D33536* L_103 = ___0_g;
+		String_t* L_104 = __this->___caption;
+		int32_t L_105 = V_0;
+		int32_t L_106 = __this->___y;
+		NullCheck(G_B35_0);
+		mFont_drawString_mDE469A4CB16A3F3FD04A903AB97B4A92388530B2(G_B35_0, L_103, L_104, L_105, ((int32_t)il2cpp_codegen_add(L_106, 7)), 2, NULL);
 		return;
 	}
 }
