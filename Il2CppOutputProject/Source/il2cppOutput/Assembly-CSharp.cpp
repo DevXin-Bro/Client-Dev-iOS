@@ -3628,6 +3628,7 @@ struct GameScr_t63B7FC1D1B33A72EE9EDC5FE114151D4CE691653_StaticFields
 	Image_t465F017E2CF22CFD1E63179753DEC9B48222C6E6* ___imgChat;
 	Image_t465F017E2CF22CFD1E63179753DEC9B48222C6E6* ___imgChat2;
 	Image_t465F017E2CF22CFD1E63179753DEC9B48222C6E6* ___imgMenu;
+	Image_t465F017E2CF22CFD1E63179753DEC9B48222C6E6* ___imgMenuFocus;
 	Image_t465F017E2CF22CFD1E63179753DEC9B48222C6E6* ___imgFocus;
 	Image_t465F017E2CF22CFD1E63179753DEC9B48222C6E6* ___imgFocus2;
 	Image_t465F017E2CF22CFD1E63179753DEC9B48222C6E6* ___imgSkill;
@@ -5765,6 +5766,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccountManagerScreen_InitSubModal_m6EFCF
 		L_11->___name = _stringLiteral8B1B99DC81C8188ECA1786FFA843045E4DE64C1A;
 		Il2CppCodeGenWriteBarrier((void**)(&L_11->___name), (void*)_stringLiteral8B1B99DC81C8188ECA1786FFA843045E4DE64C1A);
 		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AccountManagerScreen_GetPendingLoginPassword_m55AE3FFBEDDC7D01EB27D6DCEAD069917888E37B (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AccountManagerScreen_t23D5B7ED2D01BCDE2CA94991D2B49CC4DD19477E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(AccountManagerScreen_t23D5B7ED2D01BCDE2CA94991D2B49CC4DD19477E_il2cpp_TypeInfo_var);
+		String_t* L_0 = ((AccountManagerScreen_t23D5B7ED2D01BCDE2CA94991D2B49CC4DD19477E_StaticFields*)il2cpp_codegen_static_fields_for(AccountManagerScreen_t23D5B7ED2D01BCDE2CA94991D2B49CC4DD19477E_il2cpp_TypeInfo_var))->___pendingLoginPassword;
+		return L_0;
 	}
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AccountManagerScreen_CloseAddEditModal_m4A1B7EA7A6E5AA86A7CF98FFC271CE3B619BBBF2 (AccountManagerScreen_t23D5B7ED2D01BCDE2CA94991D2B49CC4DD19477E* __this, const RuntimeMethod* method) 
